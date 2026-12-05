@@ -4129,12 +4129,7 @@ songs.push(
         cover: "other image/ .jpg",
         category: "other"
     },
-    {
-        title: "  ",
-        file: "other music/ .mp3",
-        cover: "other image/.jpg",
-        category: "other"
-    },
+     
     {
         title: "shitali bayariya chhath puja song | Jode jode falwa pawan singh |   ",
         file: "other music/shitali bayariya chhath puja song.mp3",
